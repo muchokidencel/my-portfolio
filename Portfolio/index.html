@@ -3,202 +3,275 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My portfolio website</title>
+    <title>Denzel Muchoki — Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/9957b7d10e.js" crossorigin="anonymous"></script>
 </head>
 <body>
+
+    <!-- ── Header ── -->
     <div id="header">
         <div class="container">
             <nav>
-                <img src="mine/mylogo.png" class="logo">
-                <!-- <img src="./mine/tech-pulse-high-resolution-logo" class="logo"> -->
+                <div class="logo-text">DM<span>.</span></div>
                 <ul id="sidemenu">
-                    <li><a href="#header">home</a></li>
-                    <li><a href="#about">about</a></li>
-                    <li><a href="#services">services</a></li>
-                    <li><a href="#portfolio">portfolio</a></li>
-                    <li><a href="#contacts">contact</a></li>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
                     <i class="fa-solid fa-square-xmark" onclick="closemenu()"></i>
                 </ul>
                 <i class="fa-solid fa-bars" onclick="openmenu()"></i>
             </nav>
+
             <div class="header-text">
-                <p>UI/UX Designer</p>
-                <h1>Hello and <br>welcome to <span>TechFuse</span></h1>
+                <p class="tag-line">Computer Science Student &amp; Developer</p>
+                <h1>Hi, I'm <span>Denzel</span><br>Muchoki</h1>
+                <p class="header-sub">I build clean, functional software — from banking systems to web interfaces. Based in Kenya.</p>
+                <div class="header-btns">
+                    <a href="#portfolio" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-ghost">Get In Touch</a>
+                </div>
             </div>
         </div>
+
+        <!-- Floating badge -->
+        <div class="float-badge">
+            <span>Open to</span>
+            <strong>Internships</strong>
+        </div>
     </div>
-   <!-----about----->
+
+    <!-- ── About ── -->
     <div id="about">
         <div class="container">
             <div class="row">
                 <div class="about-col-1">
-                    <img src="mine/istockphoto-1344939844-1024x1024.jpg">
+                    <img src="mine/istockphoto-1344939844-1024x1024.jpg" alt="Denzel Muchoki">
+    
                 </div>
                 <div class="about-col-2">
-                    <h1 class="sub-title">about us</h1>
-                    <!------remember-->
-                    <p>write your about here!!!</p>
+                    <h1 class="sub-title">About Me</h1>
+                    <p class="about-body">
+                        I'm a Computer Science student at Chuka University with a passion for building
+                        software that solves real problems. I enjoy working across the full stack —
+                        from designing clean user interfaces to writing robust backend logic in Python.
+                        I'm always learning, always building.
+                    </p>
 
                     <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">skills</p>
-                        <p class="tab-links" onclick="opentab('experience')">experience</p>
-                        <p class="tab-links" onclick="opentab('education')">education</p>
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
                     </div>
+
                     <div class="tab-contents active-tab" id="skills">
                         <ul>
-                            <li><span>UI/UX Designer</span><br>designingweb/app interfaces</li>
-                            <li><span>web development</span><br>web app development</li>
-                            <li><span>app development</span><br>Building android/ios apps</li>
+                            <li><span>Python</span><br>OOP, Tkinter GUI, file I/O, data structures</li>
+                            <li><span>Web Development</span><br>HTML, CSS, JavaScript — responsive design</li>
+                            <li><span>UI/UX Design</span><br>Figma, wireframing, user-centred design</li>
+                            <li><span>Tools</span><br>Git, GitHub, VS Code</li>
                         </ul>
                     </div>
                     <div class="tab-contents" id="experience">
                         <ul>
-                            <li><span>UI/UX Designer</span><br>designingweb/app interfaces</li>
-                            <li><span>web development</span><br>web app development</li>
-                            <li><span>app development</span><br>Building android/ios apps</li>
+                            <li><span>2024 — Present</span><br>Freelance Web & UI Designer — building portfolio projects and client websites</li>
+                            <li><span>2023 — Present</span><br>Personal Projects — Banking System, portfolio site, UI concepts</li>
                         </ul>
                     </div>
                     <div class="tab-contents" id="education">
                         <ul>
-                            <li><span>2023-current</span><br>chuka university studying bachelor's degree in computer science</li>
-                            <li><span>2019-2022</span><br>KCSE Certificate from kiambu high school</li>
-
+                            <li><span>2023 — Present</span><br>Bachelor's Degree in Computer Science — Chuka University, Kenya</li>
+                            <li><span>2019 — 2022</span><br>KCSE Certificate — Kiambu High School</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <!----------services--------->
-    <div id="servises">
+
+    <!-- ── Services ── -->
+    <div id="services">
         <div class="container">
-            <h1 class="sub-title">My services</h1>
-            <div class="servises-list">
-                <div>
+            <p class="section-tag">What I Do</p>
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div class="service-card">
                     <i class="fa-solid fa-code"></i>
-                    <h2>Web Design</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                         Ad alias, excepturi molestias sit hic cum quo eos vitae,
-                          odio labore explicabo consequatur repudiandae magni.
-                           Temporibus suscipit provident doloremque perspiciatis consectetur.</p>
-                    <a href="#">learn more</a>
+                    <h2>Web Development</h2>
+                    <p>I build clean, responsive websites and web apps using HTML, CSS, and JavaScript — focused on performance and great user experience.</p>
+                    <a href="#contact">Work with me →</a>
                 </div>
-                <div>
+                <div class="service-card">
                     <i class="fa-solid fa-crop"></i>
                     <h2>UI/UX Design</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                         Ad alias, excepturi molestias sit hic cum quo eos vitae,
-                          odio labore explicabo consequatur repudiandae magni.
-                           Temporibus suscipit provident doloremque perspiciatis consectetur.</p>
-                    <a href="#">learn more</a>
+                    <p>I design intuitive interfaces in Figma — from wireframes to high-fidelity prototypes — that are both beautiful and easy to use.</p>
+                    <a href="#contact">Work with me →</a>
                 </div>
-                <div>
-                    <i class="fa-brands fa-figma"></i>
-                    <h2>APP Design</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                         Ad alias, excepturi molestias sit hic cum quo eos vitae,
-                          odio labore explicabo consequatur repudiandae magni.
-                           Temporibus suscipit provident doloremque perspiciatis consectetur.</p>
-                    <a href="#">learn more</a>
+                <div class="service-card">
+                    <i class="fa-solid fa-terminal"></i>
+                    <h2>Python Development</h2>
+                    <p>I build desktop applications and scripts in Python — including GUI apps with Tkinter, data processing tools, and automation.</p>
+                    <a href="#contact">Work with me →</a>
                 </div>
             </div>
         </div>
+    </div>
 
+    <!-- ── Portfolio ── -->
+    <div id="portfolio">
+        <div class="container">
+            <p class="section-tag">Selected Work</p>
+            <h1 class="sub-title">My Projects</h1>
+            <div class="work-list">
+
+                <!-- Banking System — real project -->
+                <div class="work featured">
+                    <div class="work-img-wrap">
+                        <img src="mine/istockphoto-1439425791-1024x1024.jpg" alt="PyBank Kenya">
+                        <div class="work-tag">Python · Tkinter</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>PyBank Kenya</h3>
+                        <p>A fully functional desktop banking system with deposit, withdrawal, transfer, and transaction history. Built with Python OOP and a custom dark-themed GUI.</p>
+                        <div class="work-links">
+                            <a href="https://github.com/muchokidencel/Banking-System" target="_blank" class="work-btn">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder project 2 -->
+                <div class="work">
+                    <div class="work-img-wrap">
+                        <img src="mine/istockphoto-1452604857-1024x1024.jpg" alt="Portfolio Website">
+                        <div class="work-tag">HTML · CSS · JS</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Portfolio Website</h3>
+                        <p>This responsive personal portfolio — designed and built from scratch using HTML, CSS, and JavaScript with smooth animations and mobile support.</p>
+                        <div class="work-links">
+                            <a href="https://github.com/muchokidencel" target="_blank" class="work-btn">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder project 3 -->
+                <div class="work">
+                    <div class="work-img-wrap">
+                        <img src="mine/istockphoto-1344939844-1024x1024.jpg" alt="Coming Soon">
+                        <div class="work-tag">Coming Soon</div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Next Project</h3>
+                        <p>Currently working on something new. Follow my GitHub to see what's coming next.</p>
+                        <div class="work-links">
+                            <a href="https://github.com/muchokidencel" target="_blank" class="work-btn">
+                                <i class="fa-brands fa-github"></i> Follow on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <a href="https://github.com/muchokidencel" target="_blank" class="btn">See all projects on GitHub</a>
+        </div>
     </div>
-<!-----------portfolio------------------>
-<div id="portfolio">
-    <div class="container">
-        <h1 class="sub-title">My Work</h1>
-        <div class="work-list">
-            <div class="work">
-                 <img src="mine/istockphoto-1452604857-1024x1024.jpg">
-                 <div class="layer">
-                      <h3>Social Media App</h3>
-                      <p>The app connects you to other talented </p>
-                      <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+    <!-- ── Contact ── -->
+    <div id="contact">
+        <div class="container">
+            <p class="section-tag">Let's Talk</p>
+            <h1 class="sub-title">Contact Me</h1>
+            <div class="row">
+                <div class="contact-left">
+                    <p><i class="fa-solid fa-envelope"></i>muchokidencel@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+254 742 287 027</p>
+                    <p><i class="fa-solid fa-location-dot"></i>Nairobi, Kenya</p>
+                    <div class="social-icons">
+                        <a href="" target="_blank" title="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+                        <a href="" target="_blank" title="Twitter/X"><i class="fa-brands fa-square-x-twitter"></i></a>
+                        <a href="" target="_blank" title="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://github.com/muchokidencel" target="_blank" title="GitHub"><i class="fa-brands fa-square-github"></i></a>
+                        <a href="" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="mine/Denzel_Muchoki_CV.pdf" download="Denzel_Muchoki_CV.pdf" class="btn btn2">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
                 </div>
-            </div>
-            <div class="work">
-                <img src="mine/istockphoto-1344939844-1024x1024.jpg">
-                <div class="layer">
-                    <h3>Music App</h3>
-                    <p>The app connects you to other talented </p>
-                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                </div>
-            </div>
-            <div class="work">
-                 <img src="mine/istockphoto-1439425791-1024x1024.jpg">
-                 <div class="layer">
-                    <h3>Online Shopping App</h3>
-                    <p>The app connects you to other talented </p>
-                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <div class="contact-right">
+                    <form name="contact-form" onsubmit="sendEmail(event)">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn2">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                        <span id="form-msg"></span>
+                    </form>
                 </div>
             </div>
         </div>
-        <a href="#" class="btn">See more</a>
-    </div>  
-</div>
-<!--------contact------->
-<div id="contact">
-    <div class="container">
-        <div class="row">
-            <div class="conact-left">
-                <h1 class="sub-title">contact us</h1>
-                <p><i class="fa-sharp fa-solid fa-paper-plane"></i>muchokidencel@gmail.com</p>
-                <p><i class="fa-duotone fa-phone"></i>0742287027</p>
-                <div class="social-icons">
-                    <a href=""><i class="fa-brands fa-square-facebook"></i></a>
-                    <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
-                    <a href=""><i class="fa-brands fa-square-instagram"></i></a>
-                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
-                </div>
-                <a href="" class="btn btn2">Download CV</a>
-            </div>
-            <div class="conact-right">
-                <form>
-                    <input type="text" name="Name" placeholder="Your Name" required>
-                    <input type="email" name="email" placeholder="Your Email" required>
-                    <textarea name="Message"rows="6"placeholder="Your Message"></textarea>
-                    <button type="submit" class="btn btn2">Submit</button>
-                </form>
-            </div>
+        <div class="copyright">
+            <p>© 2026 Denzel Muchoki · Built by <span>TechFuse</span></p>
         </div>
     </div>
-    <div class="copyright">
-        <p>copyright <i class="fa-sharp fa-solid fa-copyright"></i>Dencel. made by TechFuse</p>
-    </div>
-</div>
+
     <script>
-
-        var tablinks=document.getElementsByClassName("tab-links");
-        var tabcontents=document.getElementsByClassName("tab-contents");
-
-        function opentab(tabname){
-            for(tablink of tablinks){
-                tablink.classList.remove("active-link");
-            }
-            for(tabcontent of tabcontents){
-                tabcontent.classList.remove("active-tab");
-            }
+        // Tab switching
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (var tablink of tablinks) tablink.classList.remove("active-link");
+            for (var tabcontent of tabcontents) tabcontent.classList.remove("active-tab");
             event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add('active-tab');      
+            document.getElementById(tabname).classList.add("active-tab");
         }
 
-    </script>
-    <script>
-
+        // Mobile menu
         var sidemenu = document.getElementById("sidemenu");
+        function openmenu() { sidemenu.style.right = "0"; }
+        function closemenu() { sidemenu.style.right = "-200px"; }
 
-        function openmenu(){
-            sidemenu.style.right = "0"
-        }
-        function closemenu(){
-            sidemenu.style.right = "-200px"
+        // Close menu on nav link click (mobile)
+        document.querySelectorAll("#sidemenu li a").forEach(link => {
+            link.addEventListener("click", closemenu);
+        });
+
+        // Scroll-triggered fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add("visible");
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".service-card, .work, .about-col-1, .about-col-2")
+            .forEach(el => { el.classList.add("fade-up"); observer.observe(el); });
+
+        // Contact form feedback
+        function sendEmail(e) {
+            e.preventDefault();
+            document.getElementById("form-msg").textContent = "Thanks! I'll get back to you soon.";
+            document.getElementById("form-msg").style.color = "#ff004f";
+            e.target.reset();
         }
 
+        // Active nav highlight on scroll
+        const sections = document.querySelectorAll("div[id]");
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach(s => {
+                if (window.scrollY >= s.offsetTop - 100) current = s.id;
+            });
+            document.querySelectorAll("nav ul li a").forEach(a => {
+                a.classList.remove("active-nav");
+                if (a.getAttribute("href") === "#" + current) a.classList.add("active-nav");
+            });
+        });
     </script>
-
 </body>
-</html> 
+</html>
